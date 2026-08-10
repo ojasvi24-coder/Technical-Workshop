@@ -1,0 +1,35 @@
+node_modules
+client/dist
+server/dist
+.DS_Store
+npm-debug.log*
+
+# Local Claude Code settings (personal permission allowlist)
+.claude/settings.local.json
+
+# Secrets — never commit real environment files
+.env
+.env.local
+*.env
+!.env.example
+
+# SQLite database + WAL/SHM files (persisted data, not source)
+server/data/*.db
+server/data/*.db-journal
+server/data/*.db-wal
+server/data/*.db-shm
+
+# Generated data-science / ML artifacts (regenerate via the Python scripts)
+data_science/outputs/*
+!data_science/outputs/.gitkeep
+ml_pipeline/outputs/*
+!ml_pipeline/outputs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# TS build info
+*.tsbuildinfo
